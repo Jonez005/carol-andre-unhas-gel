@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carol André - Como Funciona Unhas de Gel</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #000;
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a1a1a 0%, #000 100%);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 3px solid #ffb3d9;
+        }
+        
+        .logo {
+            max-width: 250px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 20px rgba(255, 179, 217, 0.5));
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            color: #ffb3d9;
+            margin-bottom: 10px;
+            text-shadow: 0 0 20px rgba(255, 179, 217, 0.5);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            color: #fff;
+            opacity: 0.9;
+        }
+        
+        /* Main content */
+        .main-content {
+            padding: 60px 20px;
+        }
+        
+        .intro-section {
+            text-align: center;
+            margin-bottom: 80px;
+            padding: 40px;
+            background: linear-gradient(135deg, rgba(255, 179, 217, 0.1) 0%, rgba(255, 128, 191, 0.05) 100%);
+            border-radius: 20px;
+            border: 2px solid rgba(255, 179, 217, 0.3);
+        }
+        
+        .intro-section h2 {
+            font-size: 2.2em;
+            color: #ffb3d9;
+            margin-bottom: 20px;
+        }
+        
+        .intro-section p {
+            font-size: 1.2em;
+            line-height: 1.8;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        /* Steps section */
+        .steps-title {
+            text-align: center;
+            font-size: 2.5em;
+            color: #ffb3d9;
+            margin-bottom: 60px;
+            position: relative;
+        }
+        
+        .steps-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #ffb3d9, transparent);
+            margin: 20px auto;
+        }
+        
+        .step {
+            display: flex;
+            align-items: center;
+            margin-bottom: 60px;
+            background: rgba(255, 179, 217, 0.05);
+            border-radius: 20px;
+            padding: 40px;
+            border: 2px solid rgba(255, 179, 217, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .step:hover {
+            border-color: #ffb3d9;
+            box-shadow: 0 10px 40px rgba(255, 179, 217, 0.3);
+            transform: translateY(-5px);
+        }
+        
+        .step:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        
+        .step-number {
+            font-size: 5em;
+            font-weight: bold;
+            color: #ffb3d9;
+            opacity: 0.3;
+            min-width: 150px;
+            text-align: center;
+        }
+        
+        .step-content {
+            flex: 1;
+            padding: 0 40px;
+        }
+        
+        .step-content h3 {
+            font-size: 2em;
+            color: #ffb3d9;
+            margin-bottom: 15px;
+        }
+        
+        .step-content p {
+            font-size: 1.1em;
+            line-height: 1.8;
+            color: #fff;
+        }
+        
+        .step-icon {
+            font-size: 4em;
+            min-width: 120px;
+            text-align: center;
+        }
+        
+        /* Benefits section */
+        .benefits-section {
+            margin-top: 80px;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, rgba(255, 179, 217, 0.1) 0%, rgba(255, 128, 191, 0.05) 100%);
+            border-radius: 20px;
+        }
+        
+        .benefits-section h2 {
+            text-align: center;
+            font-size: 2.5em;
+            color: #ffb3d9;
+            margin-bottom: 50px;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+        
+        .benefit-card {
+            background: rgba(0, 0, 0, 0.5);
+            padding: 30px;
+            border-radius: 15px;
+            border: 2px solid rgba(255, 179, 217, 0.3);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+        
+        .benefit-card:hover {
+            border-color: #ffb3d9;
+            box-shadow: 0 10px 30px rgba(255, 179, 217, 0.4);
+            transform: translateY(-5px);
+        }
+        
+        .benefit-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-card h3 {
+            font-size: 1.5em;
+            color: #ffb3d9;
+            margin-bottom: 10px;
+        }
+        
+        .benefit-card p {
+            font-size: 1em;
+            line-height: 1.6;
+        }
+        
+        /* Footer */
+        .footer {
+            background: #1a1a1a;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 3px solid #ffb3d9;
+            margin-top: 80px;
+        }
+        
+        .footer-logo {
+            max-width: 200px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .footer p {
+            font-size: 1.1em;
+            color: #ffb3d9;
+            margin: 10px 0;
+        }
+        
+        .footer .tagline {
+            font-style: italic;
+            color: #fff;
+            opacity: 0.7;
+            margin-top: 20px;
+        }
+        
+        /* Sparkle animation */
+        @keyframes sparkle {
+            0%, 100% { opacity: 0.3; transform: scale(1); }
+            50% { opacity: 1; transform: scale(1.2); }
+        }
+        
+        .sparkle {
+            display: inline-block;
+            animation: sparkle 2s infinite;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .step {
+                flex-direction: column !important;
+                text-align: center;
+            }
+            
+            .step-number {
+                margin-bottom: 20px;
+            }
+            
+            .step-content {
+                padding: 0;
+            }
+            
+            .steps-title {
+                font-size: 1.8em;
+            }
+            
+            .intro-section h2 {
+                font-size: 1.6em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <img src="https://i.postimg.cc/pX6gwx4V/carol-andre-logo.png" alt="Carol André Logo" class="logo" onerror="this.style.display='none'">
+        <h1><span class="sparkle">✨</span> Como Funciona o Procedimento de Unhas de Gel <span class="sparkle">✨</span></h1>
+        <p>Carol André • Nail Designer</p>
+    </div>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="intro-section">
+                <h2>O Que São Unhas de Gel?</h2>
+                <p>
+                    As unhas de gel são uma técnica premium que utiliza um produto especial curado sob luz LED/UV, 
+                    proporcionando unhas resistentes, brilhantes e de aparência natural. É a escolha perfeita para 
+                    quem busca beleza duradoura e sofisticação. No estúdio Carol André, cada aplicação é feita 
+                    com precisão artesanal e produtos de alta qualidade.
+                </p>
+            </div>
+
+            <h2 class="steps-title">Passo a Passo do Procedimento</h2>
+
+            <div class="step">
+                <div class="step-number">01</div>
+                <div class="step-content">
+                    <h3>🧼 Preparação e Higienização</h3>
+                    <p>
+                        Inicio com a limpeza completa das unhas, removendo esmaltes antigos e resíduos. 
+                        Faço a assepsia com produtos específicos para garantir que suas unhas estejam 
+                        perfeitamente preparadas. Este passo é essencial para a durabilidade do procedimento.
+                    </p>
+                </div>
+                <div class="step-icon">🧼</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">02</div>
+                <div class="step-content">
+                    <h3>✂️ Cuidado com Cutículas</h3>
+                    <p>
+                        Com técnica delicada e precisa, realizo o tratamento das cutículas, removendo excessos 
+                        e modelando a área periungual. Este cuidado garante um acabamento impecável e profissional, 
+                        valorizando a beleza natural das suas mãos.
+                    </p>
+                </div>
+                <div class="step-icon">✂️</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">03</div>
+                <div class="step-content">
+                    <h3>📐 Modelagem das Unhas</h3>
+                    <p>
+                        Lixo e modelo suas unhas no formato desejado - quadrado, oval, amendoado, stiletto ou 
+                        o que mais combine com você. Em seguida, faço o lixamento suave da superfície ungueal 
+                        para criar a textura ideal que garante perfeita aderência do gel.
+                    </p>
+                </div>
+                <div class="step-icon">📐</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">04</div>
+                <div class="step-content">
+                    <h3>🧴 Aplicação do Primer</h3>
+                    <p>
+                        Aplico um primer específico que funciona como base preparatória, criando uma camada 
+                        de adesão entre a unha natural e o gel. Este produto é fundamental para garantir que 
+                        suas unhas permaneçam perfeitas por mais tempo, sem descolamentos.
+                    </p>
+                </div>
+                <div class="step-icon">🧴</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">05</div>
+                <div class="step-content">
+                    <h3>💅 Aplicação do Gel</h3>
+                    <p>
+                        Com precisão artesanal, aplico camadas finas e uniformes do gel builder de alta qualidade. 
+                        Cada camada é cuidadosamente trabalhada para criar uma estrutura resistente e natural. 
+                        Se desejar alongamento, construo o comprimento ideal nesta etapa.
+                    </p>
+                </div>
+                <div class="step-icon">💅</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">06</div>
+                <div class="step-content">
+                    <h3>💡 Catalisação na Cabine LED/UV</h3>
+                    <p>
+                        Cada camada de gel é curada sob luz LED/UV profissional. Este processo de fotopolimerização 
+                        solidifica o gel instantaneamente, garantindo resistência máxima e durabilidade. 
+                        O resultado é uma unha firme que não lasca nem descasca.
+                    </p>
+                </div>
+                <div class="step-icon">💡</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">07</div>
+                <div class="step-content">
+                    <h3>🎨 Escolha da Cor e Design</h3>
+                    <p>
+                        Agora vem a parte mais divertida! Você escolhe a cor do esmalte em gel e o design desejado. 
+                        Desde o clássico até nail arts elaboradas, pedrarias, efeitos especiais, francesinha, 
+                        degradê - as possibilidades são infinitas para expressar seu estilo único.
+                    </p>
+                </div>
+                <div class="step-icon">🎨</div>
+            </div>
+
+            <div class="step">
+                <div class="step-number">08</div>
+                <div class="step-content">
+                    <h3>✨ Finalização e Selagem</h3>
+                    <p>
+                        Aplico o top coat (selante) de alta qualidade que proporciona brilho intenso, proteção 
+                        extra e acabamento profissional. Removo a camada residual com produto específico e 
+                        finalizo com óleo para cutículas, deixando suas mãos hidratadas e perfumadas.
+                    </p>
+                </div>
+                <div class="step-icon">✨</div>
+            </div>
+
+            <div class="benefits-section">
+                <h2>Vantagens das Unhas de Gel</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⏰</div>
+                        <h3>Durabilidade</h3>
+                        <p>Permanecem impecáveis por 3 a 4 semanas sem lascar ou perder o brilho</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💪</div>
+                        <h3>Resistência</h3>
+                        <p>Proteção superior contra quebras, ideal para unhas fracas ou quebradiças</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🌟</div>
+                        <h3>Aparência Natural</h3>
+                        <p>Textura leve e acabamento que imita a perfeição das unhas naturais</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>Secagem Instantânea</h3>
+                        <p>Você sai do atendimento com as unhas completamente secas e prontas</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🎭</div>
+                        <h3>Versatilidade</h3>
+                        <p>Infinitas opções de cores, acabamentos e nail arts personalizadas</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🛡️</div>
+                        <h3>Proteção</h3>
+                        <p>Fortalece e protege as unhas naturais durante o crescimento</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <img src="https://i.postimg.cc/pX6gwx4V/carol-andre-logo.png" alt="Carol André Logo" class="footer-logo" onerror="this.style.display='none'">
+        <p><strong>CAROL ANDRÉ</strong></p>
+        <p>NAIL DESIGNER</p>
+        <p class="tagline">✨ Transformando unhas em obras de arte ✨</p>
+        <p style="margin-top: 30px; opacity: 0.6; font-size: 0.9em;">
+            🦋 Atendimento personalizado com produtos premium 🦋
+        </p>
+    </div>
+</body>
+</html>
